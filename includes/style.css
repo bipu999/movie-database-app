@@ -1,0 +1,194 @@
+/* ----------------- Global Styles ----------------- */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ----------------- Header / Navbar ----------------- */
+.navbar {
+    background-color: #111;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+}
+
+.navbar .logo {
+    font-weight: bold;
+    font-size: 22px;
+}
+
+.navbar .nav-links a {
+    color: white;
+    margin: 0 10px;
+    padding: 5px 10px;
+    transition: 0.3s;
+}
+
+.navbar .nav-links a:hover {
+    color: red;
+}
+
+.navbar .btn-add {
+    background-color: red;
+    padding: 6px 12px;
+    border-radius: 5px;
+}
+
+/* ----------------- Footer ----------------- */
+.footer {
+    background-color: #111;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+/* ----------------- Search Section ----------------- */
+.search-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;   /* centers input + message */
+    margin: 40px 0;
+}
+
+/* remove default form styling */
+.search-wrapper form {
+    background: transparent;
+    padding: 0;
+    margin: 0;
+    box-shadow: none;
+}
+
+/* search input */
+.search-wrapper input[type="text"] {
+    width: 320px;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+/* search result area */
+#searchResult {
+    margin-top: 15px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+/* no movies found message */
+.no-movies {
+    color: red;
+    font-weight: bold;
+    font-size: 16px;
+    text-align: center;
+}
+
+/* ----------------- Movie Grid ----------------- */
+.movie-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+    justify-content: center;
+}
+
+.movie-card {
+    width: 200px;
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+
+.movie-card:hover {
+    transform: scale(1.05);
+}
+
+.movie-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.movie-info {
+    padding: 10px;
+}
+
+.movie-info h3 {
+    margin: 5px 0;
+    font-size: 18px;
+    color: #111;
+}
+
+.movie-info p {
+    margin: 3px 0;
+    font-size: 14px;
+    color: #555;
+}
+
+/* ----------------- Buttons (Admin only) ----------------- */
+button {
+    background-color: #111;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #333;
+}
+
+/* ----------------- Admin Buttons ----------------- */
+.admin-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.admin-buttons form {
+    margin: 0;
+}
+
+.btn-update {
+    background-color: #2980b9;
+}
+
+.btn-update:hover {
+    background-color: #1f6391;
+}
+
+.btn-delete {
+    background-color: #c0392b;
+}
+
+.btn-delete:hover {
+    background-color: #962d22;
+}
+
+/* ----------------- Responsive ----------------- */
+@media (max-width: 600px) {
+    .movie-card {
+        width: 45%;
+    }
+
+    .search-wrapper input[type="text"] {
+        width: 90%;
+    }
+}
